@@ -45,6 +45,11 @@
   &nbsp;&nbsp;
   <img src="https://github.com/majidbmk/insy/blob/main/img/s2.png" width="45%" />
 </p>
+<p align="center">
+  <img src="https://github.com/majidbmk/insy/blob/main/img/s1.png" width="45%" />
+  &nbsp;&nbsp;
+  <img src="https://github.com/majidbmk/insy/blob/main/img/s5.png" width="45%" />
+</p>
 
 **برنامه insy میتونه :**
 
