@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="" alt="insy" width="100%" />
+  <img src="https://github.com/majidbmk/insy/blob/main/img/s3.png" alt="insy" width="100%" />
 </p>
 
 <h1 align="center"> انسی | insy </h1>
@@ -19,7 +19,7 @@
 |  size | 30 MB |
 |  platform | window |
 |  format | .exe |
-|  download | [Click Me]() |
+|  download | [Click Me](https://github.com/majidbmk/insy/tree/main/app) |
 |  source code | [Send an email.](mailto:itsmajid.dev@gmail.com) |
 |  status | 🟢Activate |
 
@@ -41,9 +41,9 @@
 این اطلاعات با کمک رابط خود مایکروسافت  استخراج و  سپس پردازش میشود
 
 <p align="center">
-  <img src="" width="45%" />
+  <img src="https://github.com/majidbmk/insy/blob/main/img/s4.png" width="45%" />
   &nbsp;&nbsp;
-  <img src="" width="45%" />
+  <img src="https://github.com/majidbmk/insy/blob/main/img/s2.png" width="45%" />
 </p>
 
 **برنامه insy میتونه :**
